@@ -20,19 +20,24 @@ Avant la formation, il est conseillé :
 
 *Note : Dans le cadre de formations courtes avec un public peu expert, colab présente l'avantage de marcher sans trop de besoin de configuration. Néanmoins,* google c'est mal. *Ce point sera détaillé durant la séance.*
 
-## Contenu du dépot
+## Contenu du dépôt
 
 Ce dépôt contient :
 
 - les diapos de la présentation
 - les données utilisées
-- les notebooks utilisés pour découvrir le langage
 - les démos présentées
+- les notebooks utilisés pour découvrir le langage
 
 **Accès facilité aux demos et notebooks :**
 
+**Démos :**
+
 - [demo_viz](https://colab.research.google.com/github/leomignot/DataSHS_initiation_python/blob/main/demo/demo_viz.ipynb)
 - [demo_network](https://colab.research.google.com/github/leomignot/DataSHS_initiation_python/blob/main/demo/demo_network.ipynb)
+
+**Notebooks :**
+
 - [01-introduction-python](https://colab.research.google.com/github/leomignot/DataSHS_initiation_python/blob/main/notebooks/01-introduction-python.ipynb)
 - [02-types-et-structures](https://colab.research.google.com/github/leomignot/DataSHS_initiation_python/blob/main/notebooks/02-types-et-structures.ipynb)
 - [03-pandas-crash-course](https://colab.research.google.com/github/leomignot/DataSHS_initiation_python/blob/main/notebooks/03-pandas-crash-course.ipynb)
