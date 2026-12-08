@@ -34,7 +34,7 @@ Ce dépôt contient :
 - [demo_viz](https://colab.research.google.com/github/leomignot/DataSHS_initiation_python/blob/main/demo/demo_viz.ipynb)
 - [demo_network](https://colab.research.google.com/github/leomignot/DataSHS_initiation_python/blob/main/demo/demo_network.ipynb)
 - [01-introduction-python](https://colab.research.google.com/github/leomignot/DataSHS_initiation_python/blob/main/notebooks/01-introduction-python.ipynb)
-- [02-data-types-and-structures-fr](https://colab.research.google.com/github/leomignot/DataSHS_initiation_python/blob/main/notebooks/02-data-types-and-structures-fr.ipynb)
+- [02-types-et-structures](https://colab.research.google.com/github/leomignot/DataSHS_initiation_python/blob/main/notebooks/02-types-et-structures.ipynb)
 - [04-data-exploration-columns-fr](https://colab.research.google.com/github/leomignot/DataSHS_initiation_python/blob/main/notebooks/04-data-exploration-columns-fr.ipynb)
 
 **Accès [aux slides](https://leomignot.github.io/DataSHS_initiation_python/slides/slides.html)**
