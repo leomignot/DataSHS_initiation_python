@@ -4,7 +4,7 @@
 
 Cette séance propose une initiation à la programmation scientifique en Python, pensée pour les SHS.  
 Python est un langage libre, simple et multiplateforme, bénéficiant d’une large communauté scientifique. Avec la multiplication des données numériques, la programmation est devenue un atout pour la collecte, le traitement et l’analyse des données.  
-La session couvrira les bases du langage et l’usage de bibliothèques (notamment pandas) pour l’analyse de données.
+La session couvrira les bases du langage et l’usage de bibliothèques (notamment Pandas) pour l’analyse de données.
 
 ## Public cible
 
@@ -29,7 +29,7 @@ Ce dépôt contient :
 - les démos présentées
 - les notebooks utilisés pour découvrir le langage
 
-**Accès facilité aux demos et notebooks :**
+**Accès facilité aux démos et notebooks :**
 
 **Démos :**
 
